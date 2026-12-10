@@ -1,0 +1,4 @@
+interface:
+  display_name: "Magpie 网关与 Codex 自动压缩配置"
+  short_description: "自动安装与配置 Magpie 网关、Xingchi Compact 和 Codex 恢复链路"
+  default_prompt: "使用 $magpie-codex-setup 自动配置这台机器上的 Magpie 网关与 Xingchi Compact，保留现有凭据和模型，验证真实线程登记并报告验收结果。"
